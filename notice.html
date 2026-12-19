@@ -8,12 +8,12 @@
     font-family: 'Khmer OS Battambang', 'Segoe UI', Arial, sans-serif;
     font-size: 13px;
     line-height: 1.8;
-    color: #F8FAFC;
+    color: #1E293B;
     direction: ltr;
     text-align: left;
     margin: 0;
-    padding: 10px;
-    background: #0F172A; /* ផ្ទៃងងឹតដើម្បីឱ្យភ្លើងពណ៌លេចធ្លោស្អាត */
+    padding: 6px;
+    background-color: #FFFFFF; /* ផ្ទៃពណ៌សស្អាត ស៊ីគ្នាជាមួយស៊ុមខាងក្រៅ */
     overflow-x: hidden;
   }
 
@@ -25,33 +25,33 @@
   }
 
   @keyframes glowPulse {
-    0%   { box-shadow: 0 0 8px rgba(239, 68, 68, 0.6), 0 0 16px rgba(239, 68, 68, 0.3); }
-    50%  { box-shadow: 0 0 14px rgba(244, 63, 94, 0.95), 0 0 26px rgba(244, 63, 94, 0.6); }
-    100% { box-shadow: 0 0 8px rgba(239, 68, 68, 0.6), 0 0 16px rgba(239, 68, 68, 0.3); }
+    0%   { box-shadow: 0 2px 6px rgba(239, 68, 68, 0.35); }
+    50%  { box-shadow: 0 4px 14px rgba(236, 72, 153, 0.65); }
+    100% { box-shadow: 0 2px 6px rgba(239, 68, 68, 0.35); }
   }
 
   @keyframes neonBorder {
-    0%   { border-color: #38BDF8; box-shadow: 0 0 12px rgba(56, 189, 248, 0.35); }
-    33%  { border-color: #A855F7; box-shadow: 0 0 14px rgba(168, 85, 247, 0.4); }
-    66%  { border-color: #EC4899; box-shadow: 0 0 14px rgba(236, 72, 153, 0.4); }
-    100% { border-color: #38BDF8; box-shadow: 0 0 12px rgba(56, 189, 248, 0.35); }
+    0%   { border-color: #38BDF8; box-shadow: 0 0 10px rgba(56, 189, 248, 0.25); }
+    33%  { border-color: #8B5CF6; box-shadow: 0 0 10px rgba(139, 92, 246, 0.25); }
+    66%  { border-color: #EC4899; box-shadow: 0 0 10px rgba(236, 72, 153, 0.25); }
+    100% { border-color: #38BDF8; box-shadow: 0 0 10px rgba(56, 189, 248, 0.25); }
   }
 
   @keyframes slideFadeIn {
-    from { opacity: 0; transform: translateY(12px); }
+    from { opacity: 0; transform: translateY(10px); }
     to   { opacity: 1; transform: translateY(0); }
   }
 
-  /* ប្រអប់កាតមេដែលមានភ្លើងពណ៌រត់ជុំវិញ */
-  .neon-card {
-    background: #1E293B;
+  /* ប្រអប់កាតមេផ្ទៃស មានស៊ុមភ្លើងពណ៌រត់ជុំវិញ */
+  .light-card {
+    background-color: #FFFFFF;
     border: 2px solid #38BDF8;
     border-radius: 12px;
-    padding: 14px;
-    animation: slideFadeIn 0.6s ease-out, neonBorder 5s linear infinite;
+    padding: 12px;
+    animation: slideFadeIn 0.5s ease-out, neonBorder 5s linear infinite;
   }
 
-  /* Badge ក្រហមមានភ្លើង Glow ភ្លឹបភ្លែត */
+  /* Badge ក្រហម-ផ្កាឈូក មានពន្លឺ Glow */
   .badge {
     display: inline-block;
     background: linear-gradient(90deg, #EF4444, #EC4899);
@@ -65,33 +65,32 @@
 
   /* ចំណងជើង */
   h3 {
-    margin: 12px 0 8px 0;
-    font-size: 16px;
-    color: #FFFFFF;
-    border-left: 4px solid #38BDF8;
+    margin: 10px 0 8px 0;
+    font-size: 15px;
+    color: #0F172A;
+    border-left: 4px solid #2563EB;
     padding-left: 10px;
-    text-shadow: 0 0 8px rgba(56, 189, 248, 0.5);
   }
 
-  /* ប្រអប់បញ្ជីព័ត៌មាន */
+  /* ប្រអប់បញ្ជីព័ត៌មានផ្ទៃខៀវស្រាល */
   .list-box {
-    background: rgba(15, 23, 42, 0.75);
-    border: 1px solid #334155;
+    background-color: #F8FAFC;
+    border: 1px solid #E2E8F0;
     border-radius: 8px;
-    padding: 10px 12px;
-    margin: 8px 0;
+    padding: 8px 12px;
+    margin: 6px 0;
   }
 
   .list-item {
-    margin: 5px 0;
-    color: #E2E8F0;
+    margin: 4px 0;
+    color: #334155;
   }
   .highlight {
-    color: #38BDF8;
+    color: #2563EB;
     font-weight: bold;
   }
-  .highlight-gold {
-    color: #FBBF24;
+  .highlight-orange {
+    color: #D97706;
     font-weight: bold;
   }
 
@@ -102,8 +101,7 @@
     display: block;
     margin: 10px 0;
     border-radius: 8px;
-    border: 1px solid #475569;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    border: 1px solid #CBD5E1;
   }
 
   /* ប៊ូតុង Gradient រត់ពណ៌ */
@@ -113,26 +111,26 @@
     background: linear-gradient(270deg, #2563EB, #7C3AED, #EC4899, #2563EB);
     background-size: 300% 300%;
     color: #FFFFFF !important;
-    padding: 10px 12px;
+    padding: 9px 12px;
     border-radius: 8px;
     font-weight: bold;
     font-size: 13px;
     text-decoration: none;
-    margin-top: 12px;
-    box-shadow: 0 4px 14px rgba(124, 58, 237, 0.45);
+    margin-top: 10px;
+    box-shadow: 0 3px 10px rgba(124, 58, 237, 0.3);
     animation: gradientFlow 4s ease infinite;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
   }
   .cta-btn:hover {
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(236, 72, 153, 0.65);
+    box-shadow: 0 5px 15px rgba(236, 72, 153, 0.45);
   }
 
   /* ផ្នែកបណ្តាញសង្គម */
   .social-section {
-    margin-top: 14px;
-    padding-top: 12px;
-    border-top: 1px solid #334155;
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid #E2E8F0;
     text-align: center;
   }
   .social-link {
@@ -141,24 +139,24 @@
     transition: transform 0.25s ease;
   }
   .social-link:hover {
-    transform: scale(1.18) translateY(-2px);
+    transform: scale(1.15) translateY(-2px);
   }
   .social-icon {
-    width: 30px;
-    height: 30px;
+    width: 28px;
+    height: 28px;
     border: none;
     display: block;
-    margin: 0 auto 3px auto;
+    margin: 0 auto 2px auto;
   }
   .social-label {
     font-size: 11px;
-    color: #CBD5E1;
+    color: #475569;
     font-weight: bold;
   }
 </style>
 </head>
 <body>
-  <div class="neon-card">
+  <div class="light-card">
     <div style="margin-bottom: 6px;">
       <span class="badge">📢 សេចក្តីជូនដំណឹង</span>
     </div>
@@ -168,11 +166,11 @@
     <div class="list-box">
       <div class="list-item">✨ បន្ថែមមុខងារ <span class="highlight">Notification Center</span> ថ្មី</div>
       <div class="list-item">⚡ កែលម្អល្បឿន និងស្ថេរភាពកម្មវិធី</div>
-      <div class="list-item">⚠️ ដើម្បីប្រើ Add-in កំណែចុងក្រោយបាន សូម Update ArcGIS Pro ទៅកំណែ <span class="highlight-gold">3.3</span> ជាមុនសិន!</div>
+      <div class="list-item">⚠️ ដើម្បីប្រើ Add-in កំណែចុងក្រោយបាន សូម Update ArcGIS Pro ទៅកំណែ <span class="highlight-orange">3.3</span> ជាមុនសិន!</div>
       <div class="list-item">💬 ទាក់ទង Admin តាម Telegram ខាងក្រោម ប្រសិនបើមានបញ្ហា។</div>
     </div>
 
-    <p style="margin: 8px 0; color: #F8FAFC;"><b>🙏 សូមអរគុណ!</b></p>
+    <p style="margin: 6px 0; color: #0F172A;"><b>🙏 សូមអរគុណ!</b></p>
 
     <!-- បើក Comment នេះបើចង់បង្ហាញរូបភាព Banner -->
     <!-- <img class="banner" src="https://www.esri.com/arcgis-blog/app/uploads/2025/09/arcgis-pro-3.6-1200x600-1a.jpg" alt="ArcGIS Pro Banner" /> -->
