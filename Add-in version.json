@@ -1,7 +1,7 @@
 {
-  "version": "2.2.0",
-  "releaseDate": "2026-12-18",
-  "downloadUrl": "https://github.com/pipovk09-HM/ArcGIS-Pro-Add-in/releases/download/2.2.0/RoadReport.esriAddinX",
-  "changelog": "• ប្តូរផ្ទាំង License & Admin ទៅជា ProWindow ទំនើប\n• កែសម្រួលប្រព័ន្ធ Sign Certificate ឱ្យដំណើរការល្អជាងមុន\n• កែបញ្ហារូបភាពព្រិលលើអេក្រង់ High-DPI\n• បានបន្ថែមមុខងារដែលប្រសើជាងមុន",
+  "version": "2.3.0",
+  "releaseDate": "2026-12-19",
+  "downloadUrl": "https://github.com/pipovk09-HM/ArcGIS-Pro-Add-in/releases/download/v2.3.0/RoadReport.esriAddinX",
+  "noticeUrl": "https://raw.githubusercontent.com/pipovk09-HM/ArcGIS-Pro-Add-in/refs/heads/main/notice.html",
   "isMandatory": false
 }
