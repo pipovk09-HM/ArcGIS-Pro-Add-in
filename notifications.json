@@ -1,23 +1,23 @@
 [
-    {
+  {
     "id": "n-20261219-05",
     "title": "នៅរយៈពេលខាងមុខនិងមានកំណែរដ៏ល្អមួយសម្រាប់ Version ចុងក្រោយរបស់ ArcGIS Pro",
     "message": "ចាំអ៊ុតមើលទាំងអស់គ្នាណា!",
     "date": "2026-12-19",
+    "link": ""
   },
   {
     "id": "n-20261219-04",
-    "title": "📢 ការកែលម្អ Ad-in ArcGIS Pro ទំជំនាន់ ២.២.១",
+    "title": "📢 ការកែលម្អ Add-in ArcGIS Pro ទៅជំនាន់ ២.២.១",
     "message": "យើងបានបន្ថែមមុខងារ Notification Center ថ្មី និងផ្ទាំងបង្ហាញ Version Add-in ថ្មី",
     "date": "2026-12-19",
     "link": "https://t.me/your_channel"
   },
   {
     "id": "n-20261219-03",
-    "title": "⚠️ បច្ចុប្បន្ន ArcGIS Pro មានកំណែរថ្មី Version 3.8 ហើយ",
-    "message": "បច្ចុប្បន្ន Add-in ArcGIS ប្រើបានតែលើ ArcGIS Pro3.3 តែប៉ុណ្ណោះ",
+    "title": "⚠️ បច្ចុប្បន្ន ArcGIS Pro មានកំណែថ្មី Version 3.8 ហើយ",
+    "message": "បច្ចុប្បន្ន Add-in ArcGIS ប្រើបានតែលើ ArcGIS Pro 3.3 តែប៉ុណ្ណោះ",
     "date": "2026-12-18",
     "link": ""
   }
 ]
-
