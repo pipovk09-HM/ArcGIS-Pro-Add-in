@@ -6,9 +6,7 @@
   "changelog": null,
   "noticeUrl": "https://raw.githubusercontent.com/pipovk09-HM/ArcGIS-Pro-Add-in/refs/heads/main/notice.html",
   "isMandatory": false,
-  "disabledTools": [
-    "CrossSection"
-  ],
+  "disabledTools": [],
   "maintenanceMessage": "មុខងារនេះកំពុងស្ថិតក្នុងការជួសជុលបណ្តោះអាសន្ន។ សូមព្យាយាមម្តងទៀតពេលក្រោយ!",
   "IsUpdateAvailable": false
 }
