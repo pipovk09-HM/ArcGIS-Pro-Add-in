@@ -1,12 +1,11 @@
 {
   "version": "2.2.1",
   "requiredProVersion": "3.3",
-  "releaseDate": "2026-12-19",
-  "downloadUrl": "https://github.com/pipovk09-HM/ArcGIS-Pro-Add-in/releases/download/v2.4.0/RoadReport.esriAddinX",
-  "changelog": null,
+  "releaseDate": "2026-12-20",
+  "downloadUrl": "https://drive.google.com/uc?export=download&id=1Nwoqsk09IEop7mo-b-9rxFZfoS5xtX7r",
   "noticeUrl": "https://raw.githubusercontent.com/pipovk09-HM/ArcGIS-Pro-Add-in/refs/heads/main/notice.html",
+  "changelog": "កែលម្អ Notification Center និងផ្ទាំង Admin",
   "isMandatory": false,
   "disabledTools": [],
-  "maintenanceMessage": "មុខងារនេះកំពុងស្ថិតក្នុងការជួសជុលបណ្តោះអាសន្ន។ សូមព្យាយាមម្តងទៀតពេលក្រោយ!",
-  "IsUpdateAvailable": false
+  "maintenanceMessage": "មុខងារនេះកំពុងស្ថិតក្នុងការជួសជុលបណ្តោះអាសន្ន។ សូមព្យាយាមម្តងទៀតពេលក្រោយ!"
 }
