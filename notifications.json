@@ -1,11 +1,14 @@
 [
+  
   {
     "id": "n-20261219-05",
-    "title": "នៅរយៈពេលខាងមុខនិងមានកំណែរដ៏ល្អមួយសម្រាប់ Version ចុងក្រោយរបស់ ArcGIS Pro",
+    "title": "នៅរយៈពេលខាងមុខនិងមានកំណែដ៏ល្អមួយសម្រាប់ Version ចុងក្រោយរបស់ ArcGIS Pro",
     "message": "ចាំអ៊ុតមើលទាំងអស់គ្នាណា!",
     "date": "2026-12-19",
-    "link": ""
+    "link": "",
+    "image": "https://drive.google.com/file/d/YOUR_FILE_ID/view?usp=sharing"
   },
+
   {
     "id": "n-20261219-04",
     "title": "📢 ការកែលម្អ Add-in ArcGIS Pro ទៅជំនាន់ ២.២.១",
