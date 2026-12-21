@@ -6,13 +6,7 @@
   "changelog": "កែលម្អ Notification Center និងផ្ទាំង Admin",
   "noticeUrl": "https://raw.githubusercontent.com/pipovk09-HM/ArcGIS-Pro-Add-in/refs/heads/main/notice.html",
   "isMandatory": false,
-  "disabledTools": [
-    "RoadReport_Custom_Tool_CrossSection",
-    "RoadReport_ShowDockPaneSearchQulityParcel",
-    "RoadReport_ShowCoreEditingTool",
-    "RoadReport_ShowLandTool_Button",
-    "RoadReport_OpenLabelBtn"
-  ],
+  "disabledTools": [],
   "maintenanceMessage": "មុខងារនេះកំពុងស្ថិតក្នុងការជួសជុលបណ្តោះអាសន្ន។ សូមព្យាយាមម្តងទៀតពេលក្រោយ!",
   "IsUpdateAvailable": true
 }
