@@ -3,9 +3,16 @@
   "requiredProVersion": "3.3",
   "releaseDate": "2026-12-20",
   "downloadUrl": "https://script.google.com/macros/s/AKfycbwvV8I-vTuuObnWEcsJlVI74A2O6PoNeICwoKB_leJToimbo_fFC63rLiPybUzmlzFJ/exec",
-  "noticeUrl": "https://raw.githubusercontent.com/pipovk09-HM/ArcGIS-Pro-Add-in/refs/heads/main/notice.html",
   "changelog": "កែលម្អ Notification Center និងផ្ទាំង Admin",
+  "noticeUrl": "https://raw.githubusercontent.com/pipovk09-HM/ArcGIS-Pro-Add-in/refs/heads/main/notice.html",
   "isMandatory": false,
-  "disabledTools": [],
-  "maintenanceMessage": "មុខងារនេះកំពុងស្ថិតក្នុងការជួសជុលបណ្តោះអាសន្ន។ សូមព្យាយាមម្តងទៀតពេលក្រោយ!"
+  "disabledTools": [
+    "RoadReport_Custom_Tool_CrossSection",
+    "RoadReport_ShowDockPaneSearchQulityParcel",
+    "RoadReport_ShowCoreEditingTool",
+    "RoadReport_ShowLandTool_Button",
+    "RoadReport_OpenLabelBtn"
+  ],
+  "maintenanceMessage": "មុខងារនេះកំពុងស្ថិតក្នុងការជួសជុលបណ្តោះអាសន្ន។ សូមព្យាយាមម្តងទៀតពេលក្រោយ!",
+  "IsUpdateAvailable": true
 }
